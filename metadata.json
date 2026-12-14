@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield – Detect the Scam Before It Traps You",
+  "description": "A modern cybersecurity dashboard that analyzes suspicious SMS messages, emails, and website URLs using server-side AI to deliver Safe, Suspicious, or High Risk verdicts, pattern explanations, and practical safety tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

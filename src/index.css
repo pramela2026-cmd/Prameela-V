@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-50: #f5f7ff;
+  --color-brand-100: #ebf0ff;
+  --color-brand-200: #d6e0ff;
+  --color-brand-500: #3b5bdb;
+  --color-brand-600: #364fc7;
+  --color-brand-700: #2f43a5;
+  --color-violet-600: #5b21b6;
+  --color-violet-700: #4c1d95;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #f8faff;
+    color: #0f172a;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f8faff;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.scamshield-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(59, 91, 219, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(91, 33, 182, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+@keyframes scanShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.scan-shimmer {
+  animation: scanShimmer 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
